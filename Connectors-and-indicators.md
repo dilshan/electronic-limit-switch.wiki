@@ -8,7 +8,7 @@
 
 **J4** - AC mains interface. This terminal is equipped with pins to supply AC mains power to the system as well as relay input/output pins.
 
-![Wiring layout.](images/electronic-limit-sw-wiring.png)
+![Wiring layout.](images/electronic-limit-sw-wiring-v2.png)
 
 **A** - AC Mains input (Max. 240VAC) - Neutral
 
