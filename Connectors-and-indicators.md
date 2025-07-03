@@ -7,3 +7,11 @@
 **POWER** - Power indicator.
 
 **J4** - AC mains interface. This terminal is equipped with pins to supply AC mains power to the system as well as relay input/output pins.
+
+![Wiring layout.](images/electronic-limit-sw-wiring.png)
+
+**A** - AC Mains input (Max. 240VAC) - Neutral
+
+**B** - AC Mains input (Max. 240VAC) - Live
+
+**C** - AC Motor or load (240VAC/5A or 30VDC/5A)
