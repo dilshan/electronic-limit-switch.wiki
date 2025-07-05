@@ -1,3 +1,5 @@
+The following tables list the components required to assemble the electronic limit switch. To reduce the PCB manufacturing cost and minimize board size, we utilize several surface-mounted parts in this module.
+
 | Reference      | Value                                                                      | Qty | Footprint    | Datasheet                                                                                                                     |
 | -------------- | -------------------------------------------------------------------------- | --- | ------------ | ----------------------------------------------------------------------------------------------------------------------------- |
 | C1             | [0.1µF](https://s.click.aliexpress.com/e/_onrKsp6)                         | 1   | THT          |                                                                                                                               |
