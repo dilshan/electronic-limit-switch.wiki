@@ -1,0 +1,13 @@
+This electronic limit switch employs a [Microchip PIC10F200](http://ww1.microchip.com/downloads/en/DeviceDoc/41239D.pdf) microcontroller to monitor inputs and control the relay.
+
+To compile and flash the firmware, you’ll need:
+
+- [MPLAB X IDE](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide) (v6.0 or later recommended)
+- [XC8 Compiler](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/xc8) (v2.40 or later)
+
+To program the PIC10F200 microcontroller, use MPLAB IPE provided by Microchip. 
+
+- First, connect the programmer (such as PICkit 3 or 4) to the target device and open MPLAB IPE. (This microcontroller can be programmed using programming pads on the PCB or a SOT23 ZIF orogramming adapters.)
+- Select the correct device (PIC10F200) and tool from the dropdown menus. 
+- Load the generated .hex file from the `dist/` folder, click *Connect* to detect the device.
+- Press *Program* to flash the firmware. 
