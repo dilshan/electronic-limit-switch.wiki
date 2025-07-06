@@ -7,7 +7,7 @@ To compile and flash the firmware, you’ll need:
 
 To program the PIC10F200 microcontroller, use MPLAB IPE provided by Microchip. 
 
-- First, connect the programmer (such as [PICkit 3](https://www.microchip.com/en-us/development-tool/pg164130) or [PICkit 4](https://www.microchip.com/en-us/development-tool/pg164140)) to the target device and open MPLAB IPE. (This microcontroller can be programmed using programming pads on the PCB or a SOT23 ZIF orogramming adapters.)
+- First, connect the programmer (such as [PICkit 3](https://www.microchip.com/en-us/development-tool/pg164130) or [PICkit 4](https://www.microchip.com/en-us/development-tool/pg164140)) to the target device and open [MPLAB IPE](https://www.microchip.com/en-us/tools-resources/production/mplab-integrated-programming-environment). (This microcontroller can be programmed using programming pads on the PCB or a SOT23 ZIF orogramming adapters.)
 - Select the correct device (PIC10F200) and tool from the dropdown menus. 
 - Load the generated .hex file from the `dist/` folder, click *Connect* to detect the device.
 - Press *Program* to flash the firmware. 
