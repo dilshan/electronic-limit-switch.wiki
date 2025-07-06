@@ -11,6 +11,6 @@ To program the PIC10F200 microcontroller, use MPLAB IPE provided by Microchip.
 
 [[images/ICSP-pinout.png]]
 
-- Select the correct device (PIC10F200) and tool from the dropdown menus. 
+- Select the correct MCU (PIC10F200) and programmer/debugger from the MPLAB IPE dropdown menus. 
 - Load the generated .hex file from the `dist/` folder, click *Connect* to detect the device.
 - Press *Program* to flash the firmware. 
