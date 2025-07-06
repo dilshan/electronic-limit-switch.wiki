@@ -17,8 +17,8 @@ The parameters to manufacture the PCB is in the below table:
 
 **Front view:**
 
-[[electronic-limit-switch-top.png]]
+[[images/ekectronic-limit-switch-top.png]]
 
 **Back view:**
 
-[[electronic-limit-switch-bottom.png]]
+[[images/ekectronic-limit-switch-bottom.png]]
