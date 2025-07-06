@@ -1,3 +1,5 @@
+[[images/electronic-limit-sw-brd-dim.png]]
+
 - Dimensions of the module (width × height) : 98.0mm × 36.2mm
 - Weight : 59.9g (± 0.2g)
 - Average power consumption (without load) : < 0.15Wh
