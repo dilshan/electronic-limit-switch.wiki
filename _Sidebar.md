@@ -1,0 +1,8 @@
+-[Home](https://github.com/dilshan/electronic-limit-switch/wiki)
+-[Bill of materials](https://github.com/dilshan/electronic-limit-switch/wiki/Bill-of-materials)
+-[Printed circuit board](https://github.com/dilshan/electronic-limit-switch/wiki/Printed-circuit-board)
+-[Firmware](https://github.com/dilshan/electronic-limit-switch/wiki/Firmware)
+-[Connectors and indicators](https://github.com/dilshan/electronic-limit-switch/wiki/Connectors-and-indicators)
+-[Setup and conﬁguration](https://github.com/dilshan/electronic-limit-switch/wiki/Setup-and-con%EF%AC%81guration)
+-[Dimensions and measurements](https://github.com/dilshan/electronic-limit-switch/wiki/Dimensions-and-measurements)
+-[License](https://github.com/dilshan/electronic-limit-switch/wiki/License)
